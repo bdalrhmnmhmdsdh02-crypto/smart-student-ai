@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Student AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎓 Smart Student AI</div>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#subjects">المواد الدراسية</a>
+        <a href="#teacher">المدرس الذكي</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            أهلاً بك في
+            <span>Smart Student AI</span>
+        </h1>
+
+        <h2>مدرسك الذكي الذي يساعدك على التفوق 🚀</h2>
+
+        <p>
+            افهم دروسك، حل واجباتك، وتدرب على الامتحانات
+            بمساعدة الذكاء الاصطناعي.
+        </p>
+
+        <button onclick="document.getElementById('subjects').scrollIntoView()">
+            ابدأ التعلم الآن
+        </button>
+
+    </div>
+
+    <div class="hero-image">
+        📚🤖
+    </div>
+
+</section>
+
+<section id="subjects">
+
+    <h2>📚 اختر صفك الدراسي</h2>
+
+    <div class="cards">
+
+        <div class="card" onclick="selectClass('أولى إعدادي')">
+            <h3>🟢 أولى إعدادي</h3>
+            <p>ابدأ رحلتك التعليمية</p>
+        </div>
+
+        <div class="card" onclick="selectClass('ثانية إعدادي')">
+            <h3>🔵 ثانية إعدادي</h3>
+            <p>طور مستواك الدراسي</p>
+        </div>
+
+        <div class="card" onclick="selectClass('ثالثة إعدادي')">
+            <h3>🟣 ثالثة إعدادي</h3>
+            <p>استعد للمرحلة القادمة</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="teacher">
+
+    <h2>🤖 المدرس الذكي</h2>
+
+    <p>اسأل عن أي درس أو سؤال وسيقوم مدرسك الذكي بمساعدتك.</p>
+
+    <div class="chat-box">
+
+        <div id="messages">
+            <p class="bot-message">
+                أهلاً بك! أنا مدرسك الذكي. كيف أساعدك اليوم؟ 😊
+            </p>
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="اكتب سؤالك هنا..."
+            >
+
+            <button onclick="sendQuestion()">إرسال</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Smart Student AI - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="script/script.js"></script>
+
+</body>
+</html>
